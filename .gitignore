@@ -1,0 +1,45 @@
+# --- Python / FastAPI backend -------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local data & secrets
+backend/superarc.db
+backend/*.db
+backend/.env
+.env
+
+# Logs
+*.log
+
+# --- Node / Nuxt frontend ------------------------------------------------
+frontend/node_modules/
+frontend/.nuxt/
+frontend/.output/
+frontend/dist/
+frontend/.env
+node_modules/
+.nuxt/
+.output/
+
+# --- Foundry / contracts build artifacts ---------------------------------
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/lib/
+contracts/anvil.log
+
+# --- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+.zcode-site/
+
+# Nuxt SPA build artifacts
+frontend/dist
+.zcode-site.json
